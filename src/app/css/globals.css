@@ -9,6 +9,13 @@
 
 
 @layer components {
+  .app-bg {
+    background:
+      radial-gradient(60rem 30rem at 10% -10%, rgba(52, 211, 153, 0.18), transparent 60%),
+      radial-gradient(50rem 30rem at 100% 0%, rgba(137, 101, 229, 0.16), transparent 60%),
+      linear-gradient(180deg, #f4f8fd 0%, #eaf1fb 100%);
+  }
+
   .container {
     @apply max-w-[1200px];
   }

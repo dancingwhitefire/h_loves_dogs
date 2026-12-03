@@ -29,8 +29,8 @@ const Header = () => {
     <header
       className={`sticky top-0 z-[5] ${
         isSticky
-          ? "bg-gradient-to-tr to-blue-400 from-green-500 shadow-md fixed w-full"
-          : "bg-gradient-to-tr to-blue-400 from-green-500"
+          ? "bg-gradient-to-r from-emerald-500 via-sky-500 to-violet-500 shadow-lg shadow-sky-900/20 fixed w-full"
+          : "bg-gradient-to-r from-emerald-500 via-sky-500 to-violet-500"
       }`}
     >
       <Navbar
@@ -40,13 +40,13 @@ const Header = () => {
         <div className="flex gap-3 items-center justify-between w-full ">
           <div className="flex gap-2 items-center justify-center">
             <div className="w-full">
-              <h1 className="animate-typing overflow-hidden whitespace-nowrap border-r-4 border-r-white pr-5 text-4xl text-white font-bold">
+              <h1 className="animate-typing overflow-hidden whitespace-nowrap border-r-4 border-r-white pr-5 text-3xl sm:text-4xl text-white font-extrabold tracking-tight drop-shadow">
                 We Love Dogs.🐕‍🦺
               </h1>
             </div>
           </div>
           <span
-            className="h-10 w-10 flex text-black dark:text-white text-opacity-65 hover:text-white hover:bg-lightprimary rounded-full justify-center items-center cursor-pointer"
+            className="h-10 w-10 flex text-white bg-white/20 hover:bg-white/35 backdrop-blur rounded-full justify-center items-center cursor-pointer transition-colors"
             onClick={() => dispatch(signOutAction())}
           >
             <Icon icon="solar:logout-2-linear" height={21} />

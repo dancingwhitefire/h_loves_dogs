@@ -13,9 +13,9 @@ const DogTable = (props: DogTableType) => {
   return (
     <SimpleBar className="max-h-full">
       <div className="overflow-x-auto">
-        <Table hoverable>
+        <Table hoverable className="[&_tbody_tr]:cursor-pointer [&_tbody_tr]:transition-colors [&_tbody_tr:hover]:bg-sky-50">
           <Table.Head>
-            <Table.HeadCell className="p-6">Photo</Table.HeadCell>
+            <Table.HeadCell className="p-6 bg-slate-50">Photo</Table.HeadCell>
             <Table.HeadCell
               onClick={() => handleSort("name")}
               style={{ cursor: "pointer" }}
@@ -97,21 +97,25 @@ const DogTable = (props: DogTableType) => {
                           alt="icon"
                           width={60}
                           height={60}
-                          className="h-[60px] w-[60px] rounded-md"
+                          className="h-[60px] w-[60px] rounded-2xl object-cover shadow-md ring-2 ring-white"
                         />
                       </div>
                     </Table.Cell>
                     <Table.Cell>
                       <div className="truncat line-clamp-2 sm:text-wrap max-w-56">
-                        <h6 className="text-sm">{dog.name}</h6>
+                        <h6 className="text-sm font-semibold">{dog.name}</h6>
                       </div>
                     </Table.Cell>
                     <Table.Cell>
-                      <div className="text-sm font-medium text-dark opacity-70 mb-2 text-wrap">
+                      <span className="inline-block rounded-full bg-lightprimary px-3 py-1 text-xs font-medium text-primary text-wrap">
                         {dog.breed}
-                      </div>
+                      </span>
                     </Table.Cell>
-                    <Table.Cell>{dog.age}</Table.Cell>
+                    <Table.Cell>
+                      <span className="rounded-full bg-lightsecondary px-2.5 py-1 text-xs font-semibold text-secondary">
+                        {dog.age} yr
+                      </span>
+                    </Table.Cell>
                     <Table.Cell>
                       {dog.zip_code
                         ? `${dog.zip_code.zip_code}, ${dog.zip_code.city}, ${dog.zip_code?.county}, ${dog.zip_code?.state}`

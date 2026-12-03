@@ -139,10 +139,15 @@ const Main = () => {
   };
 
   return (
-    <div className="rounded-sm shadow-dark-md bg-white dark:bg-darkgray py-6 px-0 relative w-full break-words">
+    <div className="rounded-3xl shadow-xl shadow-sky-900/10 ring-1 ring-white/60 bg-white/80 backdrop-blur-md dark:bg-darkgray py-8 px-0 relative w-full break-words overflow-hidden">
       <div className="px-6 ">
-        <h5 className="card-title">Let's search your favorite dogs!</h5>
-        <div className="border-black border-b-[3px] border-solid"></div>
+        <h5 className="text-2xl font-bold bg-gradient-to-r from-green-500 via-sky-500 to-violet-500 bg-clip-text text-transparent">
+          Let&apos;s search your favorite dogs!
+        </h5>
+        <p className="mt-1 text-sm text-darklink">
+          Filter by breed and age, sort the columns, and click a pup to meet them.
+        </p>
+        <div className="mt-4 h-1 w-24 rounded-full bg-gradient-to-r from-green-400 to-sky-400"></div>
       </div>
       <TableSearch
         {...{
