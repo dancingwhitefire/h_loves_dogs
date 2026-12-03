@@ -2,7 +2,7 @@
 
 A dog adoption search app built for the Fetch Frontend take-home exercise, using Next.js and TypeScript.
 
-**Live demo:** https://lovesdogs-three.vercel.app/
+**Live demo:** https://h-loves-dogs.vercel.app/
 
 ## Features
 
