@@ -19,9 +19,9 @@ const BoxedLogin = () => {
   }
 
   return (
-    <div className="relative overflow-hidden h-screen bg-muted dark:bg-dark">
+    <div className="relative overflow-hidden h-screen app-bg dark:bg-dark">
       <div className="flex h-full justify-center items-center px-4">
-        <div className="rounded-lg dark:shadow-dark-md shadow-md bg-white dark:bg-darkgray p-6 relative w-full break-words md:w-[450px] w-full border-none ">
+        <div className="rounded-3xl dark:shadow-dark-md shadow-2xl shadow-sky-900/10 ring-1 ring-white/70 bg-white/85 backdrop-blur-md dark:bg-darkgray p-8 relative w-full break-words md:w-[450px] w-full border-none ">
           <div className="flex h-full flex-col justify-center gap-2 p-0 w-full">
             <div className="flex px-24 justify-center">
               <Logo />

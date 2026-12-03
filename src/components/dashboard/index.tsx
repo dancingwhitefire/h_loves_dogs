@@ -14,9 +14,9 @@ const DashBoardIndex = ({ children }: { children: React.ReactNode }) => {
 
   return (
     <div className="flex w-full min-h-screen">
-      <div className="body-wrapper w-full bg-muted dark:bg-dark">
+      <div className="body-wrapper w-full app-bg dark:bg-dark">
         <Header />
-        <div className="container mx-auto py-30">{children}</div>
+        <div className="container mx-auto px-4 py-10">{children}</div>
       </div>
     </div>
   );

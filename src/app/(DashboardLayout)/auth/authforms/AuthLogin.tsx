@@ -96,7 +96,7 @@ const AuthLogin = () => {
       <Button
         color={"primary"}
         onClick={handleSubmit}
-        className="w-full text-primary border border-primary border-solid rounded-3xl hover:bg-primary hover:text-white hover:border-white"
+        className="w-full !bg-gradient-to-r from-emerald-500 via-sky-500 to-violet-500 !text-white border-0 rounded-full shadow-lg shadow-sky-500/30 hover:opacity-90 transition-opacity"
         disabled={loading}
       >
         Sign in

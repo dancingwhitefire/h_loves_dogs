@@ -8,8 +8,8 @@ import { TableModalType } from "@/types/components";
 const TableModal = (props: TableModalType) => {
   const { selectedDog, modalOpen, closeModal } = props;
   return (
-    <Modal show={modalOpen} onClose={closeModal}>
-      <Modal.Header></Modal.Header>
+    <Modal show={modalOpen} onClose={closeModal} size="lg" popup>
+      <Modal.Header className="bg-gradient-to-r from-emerald-500 via-sky-500 to-violet-500 [&_h3]:text-white [&_button]:text-white rounded-t-lg" />
       <Modal.Body>
         <div className="flex flex-col items-center">
           {selectedDog === null ? (
@@ -25,7 +25,7 @@ const TableModal = (props: TableModalType) => {
               <div className="h-[300px] w-[400px] bg-gray-200 rounded-md mb-4" />
             </div>
           ) : (
-            <div className="grid col-span-full items-center">
+            <div className="grid col-span-full items-center w-full">
               <div className="flex sm:flex-row flex-col justify-between px-2 py-2">
                 <div>
                   <strong>Name: {selectedDog.name}</strong>
@@ -55,7 +55,7 @@ const TableModal = (props: TableModalType) => {
                     alt={selectedDog.name}
                     width={400}
                     height={300}
-                    className="rounded-md"
+                    className="rounded-2xl shadow-lg object-cover"
                   />
                 )}
               </div>
